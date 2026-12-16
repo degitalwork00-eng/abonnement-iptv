@@ -442,6 +442,48 @@
       "w": 1280,
       "h": 720,
       "alt": "IPTV (Internet Protocol Television) — box internet, TV, tablette et téléphone recevant un match de football"
+    },
+    "guide-m3u": {
+      "id": "IPTV-DEVICE-0006",
+      "src": "/assets/img/iptv-device-0006-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-device-0006-768.webp",
+          768
+        ],
+        [
+          "/assets/img/iptv-device-0006-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-device-0006-1440.webp",
+          1440
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "IPTV player M3U — ordinateur portable affichant une liste de lecture, TV allumée en arrière-plan"
+    },
+    "blog-smarters": {
+      "id": "IPTV-DEVICE-0005",
+      "src": "/assets/img/iptv-device-0005-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-device-0005-768.webp",
+          768
+        ],
+        [
+          "/assets/img/iptv-device-0005-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-device-0005-1440.webp",
+          1440
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "IPTV Smarters Pro — homme sur un canapé avec une tablette et une TV affichant une application IPTV"
     }
   }
 }
