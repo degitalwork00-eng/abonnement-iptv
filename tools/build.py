@@ -375,7 +375,7 @@ def footer():
     )
     return f'''<footer class="ftr" id="footer"><div class="wrap">
 <div class="f-top"><div class="f-brand">{logo_html()}<p>Abonnement IPTV en France : Premium HD &amp; Full HD et Diamond 4K, 1 écran, essai gratuit 24h et support WhatsApp 24h/7j.</p>
-<a class="btn btn-wa sm js-wa" data-wa="info" href="{esc(wa_url(WA_GENERIC["info"]))}" rel="noopener" target="_blank">{brand_icon("whatsapp", "ic")} {esc(CFG["whatsapp"]["display"])}</a></div>{cols}</div>
+<a class="btn btn-wa sm js-wa" data-wa="info" href="{esc(wa_url(WA_GENERIC["info"]))}" rel="noopener" target="_blank">{brand_icon("whatsapp", "ic")} Écrire sur WhatsApp</a></div>{cols}</div>
 {pay_icons("pay f-pay")}
 <p class="f-legal">© 2026 {esc(BRAND)} · {esc(CFG["legal"]["address"])} · Service destiné à un usage personnel.</p></div></footer>'''
 
