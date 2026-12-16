@@ -1,0 +1,24 @@
+keyword,volume,kd,intent,cluster,url,role,related_keywords,faq
+abonnement iptv,18100,34,"Informational, Commercial",buying,/,primary,,"Comment fonctionne un abonnement IPTV ? | Quel abonnement IPTV choisir : Premium ou Diamond 4K ? | Peut-on tester l'abonnement IPTV avant de payer ?"
+iptv abonnement,9900,53,"Informational, Commercial",buying,/,secondary,,
+iptv premium,4400,17,Informational,buying,/,secondary,,
+abonnement iptv 12 mois,3600,18,Commercial,price,/tarifs/,primary,,"Combien coûte un abonnement IPTV 12 mois ? | Quels moyens de paiement pour l'abonnement IPTV 12 mois ? | Puis-je être remboursé sur un abonnement IPTV 12 mois ?"
+iptv abonnement 12 mois,3600,12,Informational,price,/tarifs/,secondary,,
+iptv pas cher,1600,21,Commercial,price,/tarifs/,secondary,,
+meilleur iptv,4400,39,Commercial,comparison,/meilleur-iptv/,primary,fournisseur iptv,"Comment reconnaître le meilleur IPTV ? | Le meilleur IPTV est-il forcément le plus cher ? | Comment tester un IPTV avant de s'abonner ?"
+meilleurs abonnements iptv,1300,36,"Informational, Commercial",comparison,/meilleur-iptv/,secondary,,
+meilleur iptv tv,1300,51,Commercial,comparison,/meilleur-iptv/,secondary,,
+fournisseur iptv,1300,38,Commercial,comparison,/meilleur-iptv/,related,,
+iptv france,6600,45,,channels,/chaines-iptv-france/,primary,,"Quelles catégories de chaînes propose l'IPTV France ? | Peut-on regarder l'IPTV France depuis l'étranger ? | Quelle connexion faut-il pour l'IPTV France ?"
+application iptv,3600,58,"Informational, Transactional",devices-apps,/installation-iptv/,primary,,"Quelle application IPTV choisir ? | L'application IPTV est-elle gratuite ? | Sur quels appareils installer une application IPTV ?"
+iptv app,3600,48,Informational,devices-apps,/installation-iptv/,secondary,,
+app iptv,2400,46,"Informational, Commercial",devices-apps,/installation-iptv/,secondary,,
+code iptv,4400,39,"Informational, Commercial",guides,/faq/,primary,,"Comment recevoir mon code IPTV ? | Sur combien d'écrans fonctionne mon code IPTV ? | Que faire si mon code IPTV ne marche pas ?"
+iptv smart player,6600,31,Informational,installation,/guides/iptv-smart-player/,primary,,"Comment installer IPTV Smart Player sur Smart TV ? | IPTV Smart Player est-il compatible Samsung et LG ? | Comment ajouter ma playlist dans IPTV Smart Player ?"
+iptv amazon,1300,45,"Informational, Transactional",installation,/guides/iptv-amazon-fire-tv-stick/,primary,,"Comment installer l'IPTV sur Amazon Fire TV Stick ? | Quelle application IPTV utiliser sur Amazon Fire TV ? | L'IPTV est-il fluide sur Amazon Fire TV Stick 4K ?"
+iptv internet protocol,2900,31,Navigational,guides,/guides/c-est-quoi-iptv/,primary,,"Que signifie IPTV (Internet Protocol Television) ? | Quelle différence entre IPTV et service OTT ? | Quel débit internet faut-il pour l'IPTV ?"
+iptv ott service,1300,15,Informational,guides,/guides/c-est-quoi-iptv/,secondary,,
+iptv player m3u playlist français,1600,33,Informational,installation,/guides/lecteur-m3u-playlist/,primary,,"Qu'est-ce qu'une playlist M3U ? | Quel lecteur IPTV pour une playlist M3U en français ? | Comment ouvrir une playlist M3U avec VLC ?"
+iptv smarters pro,40500,37,Informational,installation,/blog/iptv-smarters-pro/,primary,,
+boitier iptv,12100,49,Informational,devices-apps,/blog/boitier-iptv/,primary,,
+iptv boitier,6600,53,Informational,devices-apps,/blog/boitier-iptv/,secondary,,

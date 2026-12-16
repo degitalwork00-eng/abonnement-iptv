@@ -1,0 +1,13 @@
+tools/
+content/
+static/
+assets/site.css
+assets/site.js
+assets/icons/
+site-config.json
+keywords.csv
+keywords-exclusions.csv
+CLAUDE.md
+README.md
+.generated
+*.py

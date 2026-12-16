@@ -1,0 +1,342 @@
+{
+  "brand": "Abonnement IPTV",
+  "brand_short": "Abonnement",
+  "brand_accent": "IPTV",
+  "lang": "fr",
+  "locale": "fr_FR",
+  "country": "France",
+  "domain": "later",
+  "base_url": "https://abonnement-iptv.vercel.app",
+  "published": "2026-12-16",
+  "whatsapp": {
+    "display": "+212 727-866871",
+    "number": "212727866871"
+  },
+  "counts": {
+    "channels": "22000+",
+    "vod": "50000+",
+    "uptime": "99%"
+  },
+  "currency": "EUR",
+  "plans": {
+    "premium": {
+      "name": "Premium",
+      "quality": "HD & Full HD",
+      "offers": [
+        {
+          "months": 1,
+          "price": 14.99
+        },
+        {
+          "months": 3,
+          "price": 24.99
+        },
+        {
+          "months": 6,
+          "price": 34.99
+        },
+        {
+          "months": 12,
+          "price": 49.99,
+          "badge": "Le plus choisi"
+        }
+      ]
+    },
+    "diamond": {
+      "name": "Diamond 4K",
+      "quality": "4K",
+      "offers": [
+        {
+          "months": 3,
+          "price": 34.99
+        },
+        {
+          "months": 6,
+          "price": 44.99
+        },
+        {
+          "months": 12,
+          "price": 59.99
+        }
+      ]
+    }
+  },
+  "features": [
+    "{channels} chaînes TV",
+    "{vod} films et séries",
+    "Qualité {quality}",
+    "Technologie anti-freeze",
+    "Disponibilité {uptime}",
+    "1 écran",
+    "Support via WhatsApp 24h/7j"
+  ],
+  "payments": [
+    "Visa",
+    "Mastercard",
+    "Stripe",
+    "PayPal",
+    "Wise",
+    "Taptap Send"
+  ],
+  "trial": "Essai gratuit 24h via WhatsApp",
+  "refund": {
+    "short": "Remboursement total sous 1 mois, 50 % entre 1 et 2 mois",
+    "full": "Remboursement total si la demande est faite dans le mois qui suit l'achat, remboursement de 50 % entre 1 et 2 mois, aucun remboursement après 2 mois. Demande à faire via WhatsApp."
+  },
+  "legal": {
+    "publisher": "Abonnement IPTV",
+    "address": "48, Lot Al Mamounia, Route de Sefrou, 30060 Fès, Maroc",
+    "host_name": "Vercel Inc.",
+    "host_address": "340 S Lemon Ave #4133, Walnut, CA 91789, USA"
+  },
+  "reviews": [
+    {
+      "name": "Jimmy",
+      "text": [
+        "C’est impeccable 👌 No soucis",
+        "Merci de prendre des nouvelles"
+      ]
+    },
+    {
+      "name": "Ahmad",
+      "text": [
+        "Bonjour à tous, je voulais juste vous remercier pour le service IPTV que vous m’avez fourni.",
+        "Une qualité incroyable, j’en profite vraiment.",
+        "Je peux regarder toutes mes émissions préférées et le streaming est tellement fluide, j’apprécie."
+      ]
+    },
+    {
+      "name": "Angeline",
+      "text": [
+        "Maintenant je vois toutes les chaînes.",
+        "Le meilleur service, sans aucun doute, merci encore."
+      ]
+    }
+  ],
+  "nav": [
+    [
+      "Accueil",
+      "/"
+    ],
+    [
+      "Tarifs",
+      "/tarifs/"
+    ],
+    [
+      "Chaînes",
+      "/chaines-iptv-france/"
+    ],
+    [
+      "Installation",
+      "/installation-iptv/"
+    ],
+    [
+      "Guides",
+      "/guides/"
+    ],
+    [
+      "Blog",
+      "/blog/"
+    ]
+  ],
+  "footer": {
+    "Service": [
+      [
+        "Abonnement IPTV",
+        "/"
+      ],
+      [
+        "Tarifs",
+        "/tarifs/"
+      ],
+      [
+        "Essai gratuit 24h",
+        "/essai-gratuit/"
+      ],
+      [
+        "Meilleur IPTV",
+        "/meilleur-iptv/"
+      ],
+      [
+        "Chaînes IPTV France",
+        "/chaines-iptv-france/"
+      ],
+      [
+        "FAQ",
+        "/faq/"
+      ]
+    ],
+    "Guides": [
+      [
+        "Installation IPTV",
+        "/installation-iptv/"
+      ],
+      [
+        "IPTV Smarters Pro",
+        "/blog/iptv-smarters-pro/"
+      ],
+      [
+        "Boîtier IPTV",
+        "/blog/boitier-iptv/"
+      ],
+      [
+        "IPTV Smart Player",
+        "/guides/iptv-smart-player/"
+      ],
+      [
+        "IPTV sur Fire TV Stick",
+        "/guides/iptv-amazon-fire-tv-stick/"
+      ],
+      [
+        "Lecteur M3U",
+        "/guides/lecteur-m3u-playlist/"
+      ]
+    ],
+    "Informations": [
+      [
+        "Mentions légales",
+        "/mentions-legales/"
+      ],
+      [
+        "CGV",
+        "/cgv/"
+      ],
+      [
+        "Confidentialité",
+        "/confidentialite/"
+      ],
+      [
+        "Remboursement",
+        "/remboursement/"
+      ]
+    ]
+  },
+  "images": {
+    "home-hero": {
+      "id": "IPTV-HERO-D-0001",
+      "src": "/assets/img/iptv-hero-d-0001-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-hero-d-0001-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-hero-d-0001-1600.webp",
+          1600
+        ],
+        [
+          "/assets/img/iptv-hero-d-0001-1920.webp",
+          1920
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "Abonnement IPTV — famille regardant une interface IPTV sur une grande TV dans un salon"
+    },
+    "home-sport": {
+      "id": "IPTV-HERO-D-0003",
+      "src": "/assets/img/iptv-hero-d-0003-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-hero-d-0003-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-hero-d-0003-1600.webp",
+          1600
+        ],
+        [
+          "/assets/img/iptv-hero-d-0003-1920.webp",
+          1920
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "Abonnement IPTV — amis célébrant un but de football européen devant une grande TV"
+    },
+    "home-films": {
+      "id": "IPTV-HERO-D-0007",
+      "src": "/assets/img/iptv-hero-d-0007-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-hero-d-0007-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-hero-d-0007-1600.webp",
+          1600
+        ],
+        [
+          "/assets/img/iptv-hero-d-0007-1920.webp",
+          1920
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "Films et séries en IPTV — soirée cinéma en famille avec popcorn devant la TV"
+    },
+    "tarifs": {
+      "id": "IPTV-HERO-D-0002",
+      "src": "/assets/img/iptv-hero-d-0002-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-hero-d-0002-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-hero-d-0002-1600.webp",
+          1600
+        ],
+        [
+          "/assets/img/iptv-hero-d-0002-1920.webp",
+          1920
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "Abonnement IPTV 12 mois — couple sur le canapé regardant un match de football européen"
+    },
+    "chaines": {
+      "id": "IPTV-HERO-D-0005",
+      "src": "/assets/img/iptv-hero-d-0005-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-hero-d-0005-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-hero-d-0005-1600.webp",
+          1600
+        ],
+        [
+          "/assets/img/iptv-hero-d-0005-1920.webp",
+          1920
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "IPTV France — femme choisissant un programme sur une interface IPTV avec la télécommande"
+    },
+    "meilleur": {
+      "id": "IPTV-HERO-D-0006",
+      "src": "/assets/img/iptv-hero-d-0006-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-hero-d-0006-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-hero-d-0006-1600.webp",
+          1600
+        ],
+        [
+          "/assets/img/iptv-hero-d-0006-1920.webp",
+          1920
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "Meilleur IPTV — couple regardant une série sur une grande TV de home cinéma"
+    }
+  }
+}
