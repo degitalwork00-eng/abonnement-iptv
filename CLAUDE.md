@@ -4,7 +4,7 @@ Site statique généré en Python. Skill : iptv-website-master (images : iptv-im
 
 ## Règles
 - Ne jamais modifier le HTML généré à la main. Modifier `site-config.json`, `content/pages/*.html`, `assets/site.css`, `assets/site.js` ou `tools/build.py`, puis lancer `python3 tools/build.py` et `python3 tools/check.py`.
-- Domaine : pas encore acheté. `base_url` = URL Vercel dans `site-config.json`. Quand Walid connecte le domaine : changer `base_url`, rebuild, vérifier la redirection www → apex.
+- Domaine : https://meilleuriptvtv.live (apex principal, connecté à Vercel le 16 déc. 2026). `base_url` dans `site-config.json`. Redirections 301 dans `vercel.json` : www.meilleuriptvtv.live et abonnement-iptv.vercel.app → apex, chemin conservé.
 - Mapping validé : `keywords.csv` (un mot-clé = une page). Exclusions : `keywords-exclusions.csv`.
 - Focus keyword max 5 fois dans le texte visible (hors header/footer), vérifié par `tools/check.py`.
 - Articles de blog : pas de FAQ. Pages normales : 3 FAQ liées au focus.
