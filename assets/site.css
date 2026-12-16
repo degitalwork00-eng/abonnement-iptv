@@ -373,3 +373,5 @@ p{margin:0 0 1em}
 .prose,.brief,.note,.ans{overflow-wrap:break-word}
 .prose td,.prose th{overflow-wrap:anywhere;min-width:7em}
 .wa-box:focus{outline:none}
+.gph{display:grid;place-items:center;aspect-ratio:16/10;background:radial-gradient(70% 90% at 80% 10%,rgba(94,234,212,.35),transparent 60%),radial-gradient(60% 80% at 10% 100%,rgba(255,122,89,.28),transparent 60%),linear-gradient(135deg,#0F1B38,#0A1226)}
+.gph .ic{width:56px;height:56px;color:#5EEAD4;opacity:.85}

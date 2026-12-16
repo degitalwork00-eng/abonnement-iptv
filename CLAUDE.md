@@ -16,4 +16,4 @@ Chaque fichier `content/pages/*.html` commence par un bloc `<!--meta {json} -->`
 `{{pricing_home}}`, `{{pricing_full}}`, `{{best_price}}`, `{{trial_band}}`, `{{reviews}}`, `{{faq}}`, `{{cards:/url/,/url/}}`, `{{guides_list}}`, `{{blog_list}}`, `{{img:slot}}`, `{{walink:info}}`, `{{ui:icon}}`, `{{bi:whatsapp}}`, `{{pay_icons}}`, `{{wa_display}}`, `{channels}`, `{vod}`, `{uptime}`.
 
 ## Images
-Bibliothèque : iptv-image-library (PC de Walid). Images utilisées ici : IPTV-HERO-D-0001, 0002, 0003, 0005, 0006, 0007 (voir `site-config.json` → `images`). Ne pas les réutiliser sur un autre site.
+Bibliothèque : iptv-image-library (PC de Walid). Images utilisées ici : IPTV-HERO-D-0001, 0002, 0003, 0005, 0006, 0007, IPTV-INSTALL-0001, 0003, 0004, IPTV-TRUST-0002, IPTV-BLOG-0007 (voir `site-config.json` → `images`). Ne pas les réutiliser sur un autre site.

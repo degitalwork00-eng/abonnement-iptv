@@ -245,7 +245,7 @@ def cards_list(kind):
         m = pg["meta"]
         if m.get("type") != kind:
             continue
-        pic = img(m.get("image", ""), "thumb", sizes="(max-width: 700px) 100vw, 33vw")
+        pic = img(m.get("image", ""), "thumb", sizes="(max-width: 700px) 100vw, 33vw") or f'<div class="gph" aria-hidden="true">{ui("tv")}</div>'
         out.append(f'<a class="gcard" href="{m["url"]}">{pic}<div><p class="eyebrow">{esc(m.get("kicker", ""))}</p><h3>{esc(m["card_title"])}</h3><p>{esc(m["card_text"])}</p><span class="more">Lire {ui("arrow")}</span></div></a>')
     return f'<div class="gcards">{"".join(out)}</div>'
 
@@ -288,7 +288,7 @@ def render_body(body, meta):
         out = []
         for u in urls:
             pg = next(p for p in PAGES if p["meta"]["url"] == u)["meta"]
-            pic = img(pg.get("image", ""), "thumb", sizes="(max-width: 700px) 100vw, 33vw")
+            pic = img(pg.get("image", ""), "thumb", sizes="(max-width: 700px) 100vw, 33vw") or f'<div class="gph" aria-hidden="true">{ui("tv")}</div>'
             out.append(f'<a class="gcard" href="{u}">{pic}<div><p class="eyebrow">{esc(pg.get("kicker", ""))}</p><h3>{esc(pg["card_title"])}</h3><p>{esc(pg["card_text"])}</p><span class="more">Lire {ui("arrow")}</span></div></a>')
         return f'<div class="gcards">{"".join(out)}</div>'
 

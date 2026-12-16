@@ -337,6 +337,111 @@
       "w": 1280,
       "h": 720,
       "alt": "Meilleur IPTV — couple regardant une série sur une grande TV de home cinéma"
+    },
+    "installation": {
+      "id": "IPTV-INSTALL-0004",
+      "src": "/assets/img/iptv-install-0004-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-install-0004-768.webp",
+          768
+        ],
+        [
+          "/assets/img/iptv-install-0004-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-install-0004-1440.webp",
+          1440
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "Application IPTV — main tenant une télécommande pendant l'installation d'une application sur une Smart TV"
+    },
+    "essai": {
+      "id": "IPTV-TRUST-0002",
+      "src": "/assets/img/iptv-trust-0002-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-trust-0002-768.webp",
+          768
+        ],
+        [
+          "/assets/img/iptv-trust-0002-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-trust-0002-1440.webp",
+          1440
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "Essai gratuit IPTV — femme qui écrit un message sur son téléphone devant une TV allumée"
+    },
+    "guide-smart": {
+      "id": "IPTV-INSTALL-0003",
+      "src": "/assets/img/iptv-install-0003-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-install-0003-768.webp",
+          768
+        ],
+        [
+          "/assets/img/iptv-install-0003-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-install-0003-1440.webp",
+          1440
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "IPTV Smart Player — télécommande et ordinateur portable pour ajouter une liste sur une Smart TV"
+    },
+    "guide-fire": {
+      "id": "IPTV-INSTALL-0001",
+      "src": "/assets/img/iptv-install-0001-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-install-0001-768.webp",
+          768
+        ],
+        [
+          "/assets/img/iptv-install-0001-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-install-0001-1440.webp",
+          1440
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "IPTV Amazon Fire TV Stick — main qui branche une clé de streaming sur le port HDMI d'une TV"
+    },
+    "guide-quoi": {
+      "id": "IPTV-BLOG-0007",
+      "src": "/assets/img/iptv-blog-0007-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-blog-0007-768.webp",
+          768
+        ],
+        [
+          "/assets/img/iptv-blog-0007-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-blog-0007-1440.webp",
+          1440
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "IPTV (Internet Protocol Television) — box internet, TV, tablette et téléphone recevant un match de football"
     }
   }
 }
