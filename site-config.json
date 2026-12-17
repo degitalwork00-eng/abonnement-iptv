@@ -484,6 +484,27 @@
       "w": 1280,
       "h": 720,
       "alt": "IPTV Smarters Pro — homme sur un canapé avec une tablette et une TV affichant une application IPTV"
+    },
+    "blog-boitier": {
+      "id": "IPTV-DEVICE-0014",
+      "src": "/assets/img/iptv-device-0014-1280.webp",
+      "srcset": [
+        [
+          "/assets/img/iptv-device-0014-768.webp",
+          768
+        ],
+        [
+          "/assets/img/iptv-device-0014-1280.webp",
+          1280
+        ],
+        [
+          "/assets/img/iptv-device-0014-1440.webp",
+          1440
+        ]
+      ],
+      "w": 1280,
+      "h": 720,
+      "alt": "Boîtier IPTV — box Android branchée en HDMI et Ethernet sous une grande TV, avec sa télécommande"
     }
   }
 }
